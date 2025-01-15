@@ -50,10 +50,9 @@ Before displaying user-provided data on a webpage, ensure that special character
    For instance, if a user inputs:
    ```html
    <script>alert('XSS Attack');</script>
-
+   ```
    // The application should render it as:
    &lt;script&gt;alert('XSS Attack');&lt;/script&gt;
-   ```
 
 2. **Use Content Security Policy (CSP):**:  
 CSP is a security mechanism that allows you to control which resources can be loaded and executed on your site, significantly reducing the risk of XSS attacks by restricting where scripts can be loaded from.
