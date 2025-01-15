@@ -15,11 +15,11 @@ Consider the following simple login form where the user submits their username a
 ```sql
 SELECT * FROM users WHERE username = 'user_input' AND password = 'password_input';
 
--- If an attacker enters the following as the username and password:
+-- If an attacker enters the following as the password:
 ' OR '1'='1
 
 -- The query becomes:
-SELECT * FROM users WHERE username = '' OR '1'='1' AND password = '' OR '1'='1';
+SELECT * FROM users WHERE username = 'example@gmail.com' AND password = '' OR '1'='1';
 ```
 
 This query will always return TRUE because '1'='1' is a true condition, effectively bypassing authentication and logging the attacker in without needing a valid password.
