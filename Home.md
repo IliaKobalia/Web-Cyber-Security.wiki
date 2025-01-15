@@ -5,7 +5,6 @@ Welcome to the Web-Cyber-Security wiki!
 1. Web Security Fundamentals
    - Basics of web security
      - [Basic cybersecurity concepts](basic-cybersecurity-concepts)
-     - [Data protection principles](data-protection-principles)
      - [Web threats: phishing, DDoS, API attacks](web-threats)
    - Common web application vulnerabilities
      - OWASP Top 10
