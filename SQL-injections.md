@@ -20,4 +20,4 @@ If an attacker enters the following as the username:
 
 The query becomes:
 SELECT * FROM users WHERE username = '' OR '1'='1' AND password = 'password_input';
-sql```
+```
