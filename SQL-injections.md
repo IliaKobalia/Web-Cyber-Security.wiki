@@ -21,3 +21,12 @@ SELECT * FROM users WHERE username = 'user_input' AND password = 'password_input
 -- The query becomes:
 SELECT * FROM users WHERE username = '' OR '1'='1' AND password = 'password_input';
 ```
+
+This query will always return TRUE because '1'='1' is a true condition, effectively bypassing authentication and logging the attacker in without needing a valid password.
+
+###  Consequences of SQL Injection:
+
+- Unauthorized Access: Attackers can gain unauthorized access to user accounts or even administrative accounts.
+- Data Theft: Attackers can retrieve sensitive information like personal data, credit card numbers, or login credentials.
+- Data Manipulation: Attackers can modify, delete, or insert data into the database, leading to potential data loss or corruption.
+- Denial of Service: Malicious queries can be used to overload the server or cause performance issues, denying legitimate users access.
