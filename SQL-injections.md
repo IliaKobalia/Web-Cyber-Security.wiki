@@ -77,3 +77,25 @@ connection.execute(query, [username, password], (err, results, fields) => {
 // Close the connection
 connection.end();
 ```
+
+In this example, even if the user enters malicious input, the prepared statement will safely handle it.
+
+
+### 2. **Use Stored Procedures**
+Stored procedures are precompiled SQL queries stored in the database. They are executed on the database server, which makes it more difficult for attackers to inject malicious SQL code. However, stored procedures should still be used with care and never concatenate user input directly into SQL queries.
+
+
+### 3. **Input Validation and Sanitization**
+Always validate and sanitize user input to ensure that only expected data is processed. For example, if a field expects an email, ensure that the input is a valid email address. Reject any input that contains unexpected characters, such as semicolons, quotes, or other symbols used in SQL syntax.
+
+
+### 4. **Use ORM (Object-Relational Mapping) Frameworks**
+ORM frameworks abstract the database interaction and use prepared statements internally. These frameworks help developers avoid manually writing raw SQL queries, reducing the risk of SQL injection.
+
+
+### 5. **Least Privilege Principle**
+Ensure that the database account used by the application has the least privilege necessary to perform its tasks. For example, if the application only needs to read data, the database account should only have read access to the database, not write or delete access.
+
+
+### 6. **Error Handling**
+Avoid exposing detailed error messages to users. Detailed database errors can provide attackers with valuable information about the structure of your database and how to exploit vulnerabilities. Instead, log errors internally and show generic error messages to users.
