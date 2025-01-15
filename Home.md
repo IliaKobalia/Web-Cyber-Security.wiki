@@ -31,8 +31,24 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
        - [Implementing two-factor authentication (2FA)](2FA)
        - [Defending against password attacks](defending-against-password-attacks)
 3. API and Server-Side Protection
+   - API Security
+       - [Securing REST and GraphQL APIs](securing-REST-and-GraphQL-APIs)
+       - [Defending against injection attacks and unauthorized access](defending-against-injection-attacks-and-unauthorized-access)
+       - [Using CORS (Cross-Origin Resource Sharing) to protect from cross-domain attacks](using-CORS-to-protect-from-cross-domain-attacks)
+   - Input Validation and Filtering
+       - [Importance of strict data validation on the server-side](importance-of-strict-data-validation-on-the-server-side)
+       - [Preventing XSS and SQL injection on the server side](preventing-XSS-and-SQL-injection-on-the-server-side)
+   - Tools for API Security Testing
+       - [Using Burp Suite for vulnerability scanning](burp-suite-scanning)
 4. Ethical Hacking and Web Penetration Testing
-5. Certifications and Advanced Topics
+   - Penetration Testing Basics
+       - [The process of testing web application security](process-of-testing-web-application-security)
+       - [Common attack methods](common-attack-methods)
+       - [Creating reports of vulnerabilities and recommendations for remediation](creating-reports-of-vulnerabilities-and-recommendations)
+  - Penetration Testing Tools:
+       - [Burp Suite](burp-suite)
+       - [OWASP ZAP](OWASP-ZAP)
+       - [Nikto, Metasploit, and Nmap for vulnerability discovery](Nikto-Metasploit-Nmap)
 ---
 
 ## Additional Materials
