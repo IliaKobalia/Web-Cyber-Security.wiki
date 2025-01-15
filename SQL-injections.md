@@ -4,9 +4,6 @@
 
 SQL Injection is one of the most common and dangerous vulnerabilities found in web applications. It occurs when an attacker is able to manipulate an SQL query in a way that it executes unwanted commands on the database. This can lead to unauthorized access, data theft, and even data destruction. Understanding how SQL injection works and how to protect your applications from it is essential for maintaining a secure web application.
 
-## Links
-- **w3schools**: [Read here](https://www.w3schools.com/sql/sql_injection.asp)
-
 ## How SQL Injection Works
 
 SQL Injection happens when a web application improperly handles user input in SQL queries. If an application accepts user data (such as search terms, usernames, or passwords) and directly includes it in an SQL query without validating or sanitizing it, an attacker can inject malicious SQL code that alters the behavior of the query.
@@ -102,3 +99,7 @@ Ensure that the database account used by the application has the least privilege
 
 ### 6. **Error Handling**
 Avoid exposing detailed error messages to users. Detailed database errors can provide attackers with valuable information about the structure of your database and how to exploit vulnerabilities. Instead, log errors internally and show generic error messages to users.
+
+
+## Links
+- **w3schools**: [Read here](https://www.w3schools.com/sql/sql_injection.asp)
