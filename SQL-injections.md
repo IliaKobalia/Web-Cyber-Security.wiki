@@ -19,7 +19,7 @@ SELECT * FROM users WHERE username = 'user_input' AND password = 'password_input
 ' OR '1'='1
 
 -- The query becomes:
-SELECT * FROM users WHERE username = '' OR '1'='1' AND password = '' OR '1'='1';;
+SELECT * FROM users WHERE username = '' OR '1'='1' AND password = '' OR '1'='1';
 ```
 
 This query will always return TRUE because '1'='1' is a true condition, effectively bypassing authentication and logging the attacker in without needing a valid password.
