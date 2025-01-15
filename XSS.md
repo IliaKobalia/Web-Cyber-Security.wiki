@@ -51,7 +51,7 @@ Before displaying user-provided data on a webpage, ensure that special character
    ```html
    <script>alert('XSS Attack');</script>
    ```
-   // The application should render it as:
+   The application should render it as:
    &lt;script&gt;alert('XSS Attack');&lt;/script&gt;
 
 2. **Use Content Security Policy (CSP):**:  
