@@ -7,13 +7,13 @@ Cybersecurity is the practice of protecting systems, networks, and data from dig
 ## Key Concepts
 
 ### 1. **Confidentiality**
-Confidentiality ensures that information is only accessible to those who are authorized to view it. It is about protecting sensitive data from unauthorized access.
+Confidentiality is about protecting information from being accessed by anyone who isn’t authorized to see it. This means that only the people or systems allowed to access certain data can do so. For example, it’s like keeping your password or personal details in a secret place only you can access, so no one else can see them.
 
 ### 2. **Integrity**
-Integrity is the concept of maintaining the accuracy and consistency of data. It ensures that information is not tampered with and remains reliable.
+Integrity ensures that information remains accurate and unaltered. It means that data hasn’t been changed or tampered with without your knowledge. For example, if you send an important document via email, integrity ensures that the document hasn’t been altered or corrupted during the transfer and is exactly as you sent it.
 
 ### 3. **Availability**
-Availability ensures that data and services are accessible to authorized users whenever they need them. It is about maintaining uptime and system functionality.
+Availability ensures that data and services are accessible whenever they are needed. It’s like wanting to access your bank account online and having the system always up and running, so you can log in whenever you want. Availability means that there are no disruptions or "downtime," and that data or services are working smoothly without interruption.
 
 ### 4. **Authentication**
 Authentication is the process of verifying the identity of users or systems, ensuring that they are who they claim to be.
