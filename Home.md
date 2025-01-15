@@ -45,7 +45,7 @@ Welcome to the AI Wiki! This space is dedicated to providing key topics and mate
        - [The process of testing web application security](process-of-testing-web-application-security)
        - [Common attack methods](common-attack-methods)
        - [Creating reports of vulnerabilities and recommendations for remediation](creating-reports-of-vulnerabilities-and-recommendations)
-  - Penetration Testing Tools:
+   - Penetration Testing Tools:
        - [Burp Suite](burp-suite)
        - [OWASP ZAP](OWASP-ZAP)
        - [Nikto, Metasploit, and Nmap for vulnerability discovery](Nikto-Metasploit-Nmap)
