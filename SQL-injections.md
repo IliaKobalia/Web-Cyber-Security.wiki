@@ -30,3 +30,50 @@ This query will always return TRUE because '1'='1' is a true condition, effectiv
 - Data Theft: Attackers can retrieve sensitive information like personal data, credit card numbers, or login credentials.
 - Data Manipulation: Attackers can modify, delete, or insert data into the database, leading to potential data loss or corruption.
 - Denial of Service: Malicious queries can be used to overload the server or cause performance issues, denying legitimate users access.
+
+
+## How to Prevent SQL Injection
+
+Preventing SQL Injection involves proper handling of user input and the use of secure coding practices. Here are some best practices to defend against SQL injection attacks:
+
+### 1. **Use Prepared Statements (Parameterized Queries)**
+
+Prepared statements ensure that user input is treated as data, not part of the SQL query. They separate the query structure from the data being provided by the user, preventing any SQL code from being executed.
+
+#### Example in Node.js (using mysql2):
+
+```javascript
+const mysql = require('mysql2');
+
+// Create a connection to the database
+const connection = mysql.createConnection({
+  host: 'localhost',
+  user: 'root',
+  password: 'yourpassword',
+  database: 'yourdatabase'
+});
+
+// User input (e.g., from a login form)
+const username = 'user_input';
+const password = 'user_password';
+
+// Using prepared statements to prevent SQL injection
+const query = 'SELECT * FROM users WHERE username = ? AND password = ?';
+
+// Execute the prepared query with parameters
+connection.execute(query, [username, password], (err, results, fields) => {
+  if (err) {
+    console.error('Database error: ', err);
+    return;
+  }
+
+  if (results.length > 0) {
+    console.log('Login successful!');
+  } else {
+    console.log('Invalid username or password.');
+  }
+});
+
+// Close the connection
+connection.end();
+```
