@@ -1,7 +1,5 @@
 Welcome to the Web-Cyber-Security wiki!
 
-Welcome to the AI Wiki! This space is dedicated to providing key topics and materials that cover various aspects of Artificial Intelligence (AI).
-
 
 ### Table of Contents
 1. Web Security Fundamentals
