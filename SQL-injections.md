@@ -16,7 +16,7 @@ Consider the following simple login form where the user submits their username a
 SELECT * FROM users WHERE username = 'user_input' AND password = 'password_input';
 
 -- If an attacker enters the following as the username and password:
-' OR '1'='1
+" OR '1'='1"
 
 -- The query becomes:
 SELECT * FROM users WHERE username = '' OR '1'='1' AND password = '' OR '1'='1';
