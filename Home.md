@@ -7,7 +7,7 @@ Welcome to the Web-Cyber-Security wiki!
      - [Basic cybersecurity concepts](basic-cybersecurity-concepts)
      - [Web threats: phishing, DDoS, API attacks](web-threats)
    - Common web application vulnerabilities
-     - OWASP Top 10
+     - OWASP Top:
        - [SQL injections](SQL-injections)
        - [XSS (cross-site scripting)](XSS)
        - [CSRF (cross-site request forgery)](CSRF)
@@ -17,7 +17,7 @@ Welcome to the Web-Cyber-Security wiki!
      - [Importance of HTTPS for security](importance-of-HTTPS-for-security)
      - [What SSL and TLS are, and how they protect data](what-SSL-and-TLS-are)
 2. Protecting Web Application Vulnerabilities
-   - OWASP Top 10
+   - OWASP Top:
        - [SQL injections](SQL-injections-protection)
        - [XSS (cross-site scripting)](XSS-protection)
        - [CSRF (cross-site request forgery)](CSRF-protection)
